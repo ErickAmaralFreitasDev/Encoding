@@ -1,0 +1,14 @@
+/home/maul/Documents/Testes/Encoding/bin/Debug/net10.0/Encoding
+/home/maul/Documents/Testes/Encoding/bin/Debug/net10.0/Encoding.deps.json
+/home/maul/Documents/Testes/Encoding/bin/Debug/net10.0/Encoding.runtimeconfig.json
+/home/maul/Documents/Testes/Encoding/bin/Debug/net10.0/Encoding.dll
+/home/maul/Documents/Testes/Encoding/bin/Debug/net10.0/Encoding.pdb
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.GeneratedMSBuildEditorConfig.editorconfig
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.AssemblyInfoInputs.cache
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.AssemblyInfo.cs
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.csproj.CoreCompileInputs.cache
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.dll
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/refint/Encoding.dll
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.pdb
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/Encoding.genruntimeconfig.cache
+/home/maul/Documents/Testes/Encoding/obj/Debug/net10.0/ref/Encoding.dll
